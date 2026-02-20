@@ -1,0 +1,49 @@
+/* styles.css */
+.root {
+    -fx-background-color: #f9f9f9; /* Warna latar belakang */
+}
+
+#loginButton {
+    -fx-background-color: #3498db; /* Warna tombol login */
+    -fx-text-fill: white; /* Warna teks pada tombol login */
+    -fx-font-size: 14px; /* Ukuran teks */
+    -fx-font-weight: bold; /* Ketebalan teks */
+    -fx-padding: 8 16; /* Padding */
+}
+
+#posButton {
+    -fx-background-color: #2ecc71; /* Warna tombol POS */
+    -fx-text-fill: white; /* Warna teks pada tombol POS */
+    -fx-font-size: 14px; /* Ukuran teks */
+    -fx-font-weight: bold; /* Ketebalan teks */
+    -fx-padding: 8 16; /* Padding */
+}
+
+#inputBox {
+    -fx-spacing: 10;
+}
+
+.button {
+    -fx-background-color: #3498db; /* Warna tombol */
+    -fx-text-fill: white; /* Warna teks pada tombol */
+    -fx-font-size: 14px; /* Ukuran teks */
+    -fx-font-weight: bold; /* Ketebalan teks */
+    -fx-padding: 8 16; /* Padding */
+}
+
+#switchModeButton {
+    -fx-background-color: #2ecc71; /* Warna tombol mode */
+    -fx-text-fill: white; /* Warna teks pada tombol mode */
+    -fx-font-size: 14px; /* Ukuran teks */
+    -fx-font-weight: bold; /* Ketebalan teks */
+    -fx-padding: 8 16; /* Padding */
+}
+
+#addedProductTable {
+    -fx-background-color: #ffffff; /* Warna latar belakang tabel */
+}
+
+.label {
+    -fx-font-size: 16px; /* Ukuran teks label */
+    -fx-font-weight: bold; /* Ketebalan teks label */
+}
